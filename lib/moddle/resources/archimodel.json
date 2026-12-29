@@ -1,0 +1,102 @@
+{
+  "name": "ArchiModel extensions",
+  "uri": "https://archimodel.net/xsd/1.0/",
+  "prefix": "am",
+  "xml": {
+    "tagAlias": "lowerCase"
+  },
+  "types": [
+    {
+      "name": "ViewExtension",
+      "extends": [
+        "archimate:ViewType"
+      ],
+      "properties": [
+        {
+          "name": "connectionRouterType",
+          "isAttr": true,
+          "type": "String"
+        }
+      ]
+    },
+    {
+      "name": "ModelExtension",
+      "extends": [
+        "archimate:Model"
+      ],
+      "properties": [
+        {
+          "name": "unusedConcepts",
+          "isAttr": true,
+          "type": "String"
+        }
+      ]
+    },
+    {
+      "name": "NodeExtension",
+      "extends": [
+        "archimate:ViewNodeType"
+      ],
+      "properties": [
+        {
+          "name": "textAlign",
+          "isAttr": true,
+          "type": "String"
+        },
+        {
+          "name": "labelX",
+          "isAttr": true,
+          "type": "Integer"
+        },
+        {
+          "name": "labelY",
+          "isAttr": true,
+          "type": "Integer"
+        },
+        {
+          "name": "showLabel",
+          "isAttr": true,
+          "type": "Boolean"
+        },
+        {
+          "name": "viewRef",
+          "isAttr": true,
+          "type": "String"
+        }
+      ]
+    },
+    {
+      "name": "ConnectionExtension",
+      "extends": [
+        "archimate:ConnectionType"
+      ],
+      "properties": [
+        {
+          "name": "labelX",
+          "isAttr": true,
+          "type": "Integer"
+        },
+        {
+          "name": "labelY",
+          "isAttr": true,
+          "type": "Integer"
+        },
+        {
+          "name": "showLabel",
+          "isAttr": true,
+          "type": "Boolean"
+        },
+        {
+          "name": "strengthX",
+          "isAttr": true,
+          "type": "Integer"
+        },
+        {
+          "name": "strengthY",
+          "isAttr": true,
+          "type": "Integer"
+        }
+      ]
+    }
+  ]
+}

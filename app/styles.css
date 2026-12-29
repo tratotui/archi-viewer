@@ -1,0 +1,170 @@
+:root {
+  color: #202a38;
+  background: #fff;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; height: 100%; margin: 0; }
+body { min-width: 640px; overflow: hidden; }
+.app-shell { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.topbar {
+  display: flex; align-items: center; gap: 26px; height: 54px; flex: 0 0 54px;
+  padding: 0 18px; border-bottom: 1px solid #d8d8d8; background: #fff;
+}
+.brand { display: flex; align-items: center; gap: 11px; color: #18263a; text-decoration: none; font-size: 17px; font-weight: 750; letter-spacing: -.5px; }
+.brand-light { color: #768397; font-weight: 450; }
+.brand-mark { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 9px; background: #2457a7; color: #fff; font: 750 18px Georgia, serif; }
+.model-heading { display: flex; flex-direction: column; gap: 3px; padding-left: 28px; border-left: 1px solid #e5e9ef; }
+.model-heading strong { font-size: 14px; font-weight: 650; }
+.eyebrow { color: #8491a3; font-size: 9px; font-weight: 750; letter-spacing: 1.25px; }
+.topbar-meta { display: flex; align-items: center; gap: 8px; margin-left: auto; color: #758195; font-size: 12px; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: #3da77d; box-shadow: 0 0 0 3px #e4f5ed; }
+.workspace { display: flex; flex: 1; min-height: 0; padding: 0; }
+.canvas-column { position: relative; display: flex; flex: 1; min-width: 0; flex-direction: column; overflow: hidden; background: #fff; }
+.canvas-toolbar { display: flex; z-index: 1; align-items: center; justify-content: space-between; min-height: 48px; padding: 5px 16px; border-bottom: 1px solid #d8d8d8; background: #fff; }
+.canvas-toolbar h1 { margin: 2px 0 0; font-size: 14px; font-weight: 650; letter-spacing: -.2px; }
+.canvas-toolbar-actions { display: flex; align-items: center; gap: 18px; }
+.back-button { border: 1px solid #cbd2dc; border-radius: 3px; padding: 6px 9px; background: #fff; color: #42526a; font-size: 11px; cursor: pointer; }
+.back-button:hover, .back-button:focus-visible { background: #f2f5f9; border-color: #91a2b8; }
+.canvas-hint { color: #99a3b2; font-size: 11px; }
+.archimate-external-link {
+  width: 22px;
+  height: 22px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: #176bb2;
+  color: #fff;
+  box-shadow: 0 1px 4px #0003;
+  font: 700 14px/18px system-ui, sans-serif;
+  cursor: pointer;
+}
+.archimate-external-link:hover, .archimate-external-link:focus-visible { background: #0c4f89; }
+.viewer-canvas { position: relative; flex: 1; min-height: 0; overflow: hidden; padding-left: 270px; }
+.viewer-canvas .djs-container {
+  background-color: #fff;
+  background-image: radial-gradient(circle, #d9dde4 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+.canvas-toolrail {
+  position: absolute;
+  z-index: 9;
+  top: auto;
+  bottom: 12px;
+  left: 284px;
+  display: flex;
+  flex-direction: column;
+  padding: 4px;
+  border: 1px solid #bfc4ca;
+  border-radius: 3px;
+  background: #f8f9fa;
+}
+.canvas-toolrail button {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid #d4d7db;
+  background: transparent;
+  color: #20252b;
+  font-size: 23px;
+  cursor: pointer;
+}
+.canvas-toolrail button:last-child { border-bottom: 0; }
+.canvas-toolrail button:hover, .canvas-toolrail button:focus-visible { background: #e8ebef; }
+.archimate-view-tree {
+  position: fixed;
+  z-index: 1000;
+  top: 102px;
+  left: 0;
+  bottom: 28px;
+  width: 270px;
+  border-right: 1px solid #d8d8d8;
+  border-left: 0;
+  background: #f1f2f2;
+  box-shadow: none;
+}
+
+.archimate-view-reference {
+  cursor: pointer;
+}
+
+.archimate-view-reference:hover .djs-visual > :first-child {
+  stroke: #1677c8;
+  stroke-width: 2px;
+}
+.djs-element.archimate-inspectable { cursor: pointer; }
+.djs-element.archimate-inspectable:hover { filter: drop-shadow(0 1px 2px #176bb244); }
+.properties-panel {
+  display: flex;
+  flex: 0 0 310px;
+  min-width: 260px;
+  flex-direction: column;
+  overflow: auto;
+  border-left: 1px solid #d8d8d8;
+  background: #fff;
+}
+.properties-panel-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 13px 15px 12px;
+  border-bottom: 1px solid #e2e5e9;
+  background: #fff;
+}
+.properties-panel-header h2 {
+  overflow: hidden;
+  margin: 0;
+  color: #263448;
+  font-size: 14px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.properties-empty { padding: 16px 15px; color: #8491a3; font-size: 12px; line-height: 1.5; }
+.properties-content { padding: 12px 0 18px; }
+.properties-type {
+  margin: 0 15px 10px;
+  color: #78869a;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: .35px;
+  overflow-wrap: anywhere;
+}
+.properties-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 11px; }
+.properties-table th, .properties-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #edf0f3;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.properties-table th {
+  color: #6e7c90;
+  background: #f6f7f8;
+  font-size: 10px;
+  font-weight: 650;
+}
+.properties-table th:first-child, .properties-table td:first-child { width: 40%; color: #5f6d80; }
+.properties-table td:last-child { color: #263448; }
+.statusbar { display: flex; align-items: center; justify-content: space-between; height: 28px; flex: 0 0 28px; padding: 0 16px; border-top: 1px solid #d8d8d8; color: #8b96a6; font-size: 10px; }
+.error-banner { position: absolute; z-index: 20; top: 56px; left: 290px; right: 16px; padding: 11px 14px; border: 1px solid #f1d39a; border-radius: 3px; background: #fff8e9; color: #815b13; font-size: 12px; }
+.error-banner--warning { }
+@media (max-width: 850px) {
+  .topbar { gap: 16px; padding: 0 12px; }
+  .model-heading { padding-left: 16px; }
+  .canvas-hint { display: none; }
+  .viewer-canvas { padding-left: 220px; }
+  .archimate-view-tree { top: 102px; left: 0; bottom: 28px; width: 220px; }
+  .canvas-toolrail { left: 232px; }
+  .error-banner { left: 230px; right: 12px; }
+  .properties-panel { flex-basis: 260px; min-width: 240px; }
+}

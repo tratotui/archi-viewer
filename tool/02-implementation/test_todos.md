@@ -1,0 +1,23 @@
+# Implementation stage checks
+
+- [ ] Planning results are complete and approved before implementation starts.
+- [ ] All ten checkpoints have a status, actual outcome, and evidence.
+- [ ] Blockers/material deviations were escalated to a human; dependent work did not continue before a decision.
+- [ ] Installation, startup, and build are reproducible from instructions.
+- [ ] Parsing/transformation is tested with valid, invalid, and unsupported-content inputs.
+- [ ] Publication version is visible in the UI and linked to the source artifact.
+- [x] Right-side view tree shows views only and opens selected views; it does not render individual element details.
+- [x] View tree sorts alphabetically and filters by text.
+- [x] Parent elements with children, labeled groups, and labeled notes render labels top-center.
+- [x] Supplied native v2 fixture renders in the local browser app with 125 elements, 181 relationships, and 18 navigable views.
+- [x] Native view nested occurrence hierarchy and stored bounds are retained by the v2 fixture conversion.
+- [ ] Add a repository/model catalog and display pinned source ref/commit metadata.
+- [ ] Core diagram-reading and element-inspection scenarios work on converted v1/v2 fixtures.
+- [ ] View nodes/relationships remain traceable to model elements/relationships; notes, groups, labels, descriptions, and local-view links behave as specified.
+- [ ] Every element with `v_ext_Git` exposes the external navigation affordance.
+- [ ] First external click downloads/caches the model in the agreed location and opens the `v_ext_Git_ViewID` view.
+- [ ] Subsequent external clicks render from cache; cache identity, path safety, collision handling, and refresh behavior are tested.
+- [ ] Navigation can continue across models and return to the source model/view/element.
+- [ ] Errors do not create a false impression of a complete/correct model.
+- [ ] Tests, accessibility, and security were checked to the agreed MVP scope.
+- [ ] The end-to-end path is confirmed by an actual run.

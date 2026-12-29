@@ -1,0 +1,27 @@
+# Planning stage checks
+
+- [ ] Read-only viewer goal and primary reader journeys are confirmed.
+- [ ] Cross-model deep dive is included in MVP scope and acceptance criteria.
+- [ ] v1/v2 are recorded as Git-backed plugin storage generations: v1 root `model/` with folders and `folder.xml`; v2 root `*.archimate` file.
+- [ ] Exact plugin release mapping and v2 file format are validated, not inferred.
+- [ ] Sanitized, representative v1/v2 repository fixtures are available and identified by provenance/version.
+- [ ] Repository layouts, XML/single-file serialization, views, assets, and references are inspected for both generations.
+- [ ] coArchi source loaders/importers/exporters and tests are reviewed as part of format analysis.
+- [ ] Fixtures cover notes, local-view links, groups, group labels/descriptions, and cross-layer relationships.
+- [ ] The design preserves model elements/relationships separately from view occurrences and can trace occurrences to model objects.
+- [ ] Archi repositories group/catalog organization and discovery are documented.
+- [ ] Parser feasibility is demonstrated without requiring a running Archi desktop process.
+- [ ] Renderer candidate is compared using real fixtures, including layout fidelity and a views-only right-side tree; the panel does not render element/property details.
+- [ ] Renderer spike records exact library version, supported input namespace/format, read-only viewer module choice, and project Node/runtime requirements.
+- [ ] Both supplied fixtures are tested through the proposed adapter and renderer; view geometry and representative features are visually compared with Archi.
+- [ ] `v_ext_Git` locator syntax, `v_ext_Git_ViewID` semantics, ref policy, and auth/trust model are documented or explicitly left as decisions.
+- [ ] Every `v_ext_Git` element has a specified external-link/arrow affordance and first-click behavior.
+- [ ] First click downloads and caches the external model at `./.cache/external-models/<model-name>`, then opens the `v_ext_Git_ViewID` view in the main canvas.
+- [ ] Subsequent clicks use the cached model; cache-hit behavior is testable and refresh/invalidation policy is documented.
+- [ ] Cache path handling prevents traversal and safely distinguishes distinct repositories with colliding model names.
+- [ ] External navigation threat model covers SSRF, credential leakage, access control, cycles, and unavailable targets.
+- [ ] Git host support, default ref, and historical-ref scope are agreed.
+- [ ] Snapshot/version identity and freshness display are defined.
+- [ ] MVP acceptance criteria, including view semantics, local-view navigation, cross-model deep dive, and return-to-origin, are specific and approved.
+- [ ] Hosting, browser/accessibility, performance, and data-sensitivity constraints are recorded.
+- [ ] No planning check is marked complete without evidence.

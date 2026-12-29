@@ -1,0 +1,22 @@
+services:
+  archi-viewer:
+    build: .
+    ports:
+      - "${ARCHI_BIND_ADDRESS:-127.0.0.1}:${ARCHI_HTTP_PORT:-4173}:4173"
+    environment:
+      ARCHI_HOST: 0.0.0.0
+      ARCHI_PORT: 4173
+      ARCHI_WORKSPACE_ROOT: /app
+      ARCHI_MODEL_ROOT: /app/examples-archi-files
+      ARCHI_CACHE_DIR: /data/archimate-cache
+      ARCHI_CACHE_TTL_SECONDS: ${ARCHI_CACHE_TTL_SECONDS:-3600}
+      ARCHI_MODEL_CATALOG_JSON: ${ARCHI_MODEL_CATALOG_JSON:-}
+      GITLAB_BASE_URL: ${GITLAB_BASE_URL:-https://gitlab.com}
+      GITLAB_API_VERSION: ${GITLAB_API_VERSION:-v4}
+      GITLAB_TOKEN: ${GITLAB_TOKEN:-}
+    volumes:
+      - archimate-cache:/data/archimate-cache
+    restart: unless-stopped
+
+volumes:
+  archimate-cache:

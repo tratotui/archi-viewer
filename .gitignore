@@ -1,0 +1,8 @@
+.env
+.cache/
+node_modules/
+dist/
+coverage/
+.idea
+*.iml
+.DS_Store.vitest/
